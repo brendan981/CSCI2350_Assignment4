@@ -1,0 +1,26 @@
+--- Start ---
+Granola Bar: 24
+Apple Juice: 8
+Trail Mix: 6
+Chips: 30
+Bottled Water: 40
+Low items: 0
+--- data/sales_tuesday.csv ---
+Skipped Ben: No item named Cookies
+Skipped Tom: Not enough Trail Mix
+Sales: 5
+--- data/sales_wednesday.csv ---
+Error: Cannot open data/sales_wednesday.csv
+--- data/sales_thursday.csv ---
+Skipped Amy: No item named granola bar
+Sales: 5
+--- End ---
+Granola Bar: 17
+Apple Juice: 3 (low)
+Trail Mix: 0 (low)
+Chips: 23
+Bottled Water: 29
+Low items: 2
+--- Buy before Friday ---
+Apple Juice
+Trail Mix
