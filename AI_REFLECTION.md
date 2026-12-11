@@ -10,14 +10,14 @@ leave this template unchanged.
 
 Name the tool and the class, function, or code section you asked about.
 
-Answer: TODO
+Answer: AI not used
 
 ## 2 What did you change
 
 Describe one suggestion you accepted, changed, or rejected. Identify the code
 and explain your decision.
 
-Answer: TODO
+Answer: N/A
 
 ## 3 What did you test
 
@@ -25,4 +25,4 @@ Give one check or report line, the output you expected, and the output you
 obtained. Describe one code change you made after testing, or explain why no
 change was needed.
 
-Answer: TODO
+Answer: N/A
